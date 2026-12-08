@@ -39,6 +39,16 @@
     h2 { font-size:clamp(2rem,4vw,3.3rem); margin:10px 0 14px; }
     .intro { color:var(--muted); font-size:1.06rem; }
     .concept-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .concept-grid.five { grid-template-columns:repeat(5,1fr); }
+    .concept .application { margin-top:12px; padding-top:11px; border-top:1px solid var(--line); font-size:.9rem; }
+    .hunt-panel { background:#182238; color:white; border-radius:18px; padding:30px; margin-top:28px; }
+    .hunt-panel p { color:#d5dbea; }
+    .hunt-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:15px; margin-top:22px; }
+    .hunt-concept { background:#26334c; border:1px solid #3a4964; border-radius:12px; padding:18px; }
+    .hunt-concept h3 { color:#f6c94a; font-size:1.12rem; margin:0 0 7px; }
+    .hunt-concept p { margin:0; font-size:.94rem; }
+    .hunt-concept:last-child { grid-column:1 / -1; }
+    .hunt-pullquote { border-left:3px solid #f6c94a; padding:4px 0 4px 18px; margin:24px 0 0; color:#fff; font:600 1.15rem "Space Grotesk",sans-serif; }
     .concept, .media-card, .note { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:23px; }
     .concept .num { color:var(--red); font:700 1.7rem "Space Grotesk",sans-serif; }
     .concept h3, .media-card h3 { margin:10px 0 8px; font-size:1.3rem; }
@@ -78,7 +88,7 @@
     .hall-copy p { margin:0; color:var(--muted); }
     .shiny-label { display:inline-block; margin-bottom:9px; padding:4px 9px; border-radius:99px; background:#fff3cf; color:#896313; font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
     .hall-note { margin-top:24px; padding:22px 24px; border-radius:14px; background:#f0ede4; color:var(--ink); }
-    @media(max-width:760px) { .hall-grid { grid-template-columns:1fr 1fr; } }
+    @media(max-width:900px) { .concept-grid.five { grid-template-columns:repeat(2,1fr); } }\n    @media(max-width:760px) { .hall-grid { grid-template-columns:1fr 1fr; } .hunt-grid { grid-template-columns:1fr; } .hunt-concept:last-child { grid-column:auto; } }
     @media(max-width:480px) { .hall-grid { grid-template-columns:1fr; } }
     .sources { padding-top:45px; }
     .sources li { margin:10px 0; color:var(--muted); overflow-wrap:anywhere; }
@@ -91,7 +101,7 @@
   <div class="topbar"><div class="wrap nav">
     <a class="brand" href="#home">POKÉMON<span>.</span> / MEDIA STUDY</a>
     <nav aria-label="Main navigation">
-      <a href="#framework">Course concepts</a><a href="#universe">Media universe</a><a href="#hotcool">Hot & cool</a><a href="#timeline">Timeline</a><a href="#halloffame">Hall of Fame</a><a href="#reflection">My connection</a>
+      <a href="#framework">Course concepts</a><a href="#universe">Media universe</a><a href="#hotcool">Hot & cool</a><a href="#timeline">Timeline</a><a href="#halloffame">Hall of Fame</a><a href="#hunt">Shiny hunting</a><a href="#reflection">My connection</a>
     </nav>
   </div></div>
 
@@ -108,10 +118,12 @@
       <div class="section-head"><div class="kicker">01 / The framework</div><h2>One franchise, many media.</h2>
         <p class="intro">Pokémon is useful to study because the same recognizable world travels through different media. Each platform offers something different, and audiences participate in different ways.</p>
       </div>
-      <div class="concept-grid">
-        <article class="concept"><div class="num">01</div><h3>Transmedia</h3><p>A storyworld or property expands across multiple media platforms. Pokémon's games, anime, films, cards, and apps each contribute a different experience.</p></article>
-        <article class="concept"><div class="num">02</div><h3>Convergence</h3><p>Media forms and technologies overlap. Pokémon connects play, television, collecting, mobile technology, online networks, and commerce.</p></article>
-        <article class="concept"><div class="num">03</div><h3>Participation</h3><p>Fans are not only spectators. They play, trade, battle, collect, create, discuss, and build communities around the franchise.</p></article>
+      <div class="concept-grid five">
+        <article class="concept"><div class="num">01</div><h3>Integration</h3><p>How image, sound, text, performance, design, and technology combine into one connected media experience.</p><p class="application"><strong>Pokémon example:</strong> A game combines creature artwork, regional music, dialogue, animation, sound effects, and the player's actions.</p></article>
+        <article class="concept"><div class="num">02</div><h3>Immersion</h3><p>How media pulls audiences into a sensory, emotional, psychological, or virtual environment.</p><p class="application"><strong>Pokémon example:</strong> Exploring a region, hearing its soundtrack, and discovering creatures can make its world feel like a place to spend time in.</p></article>
+        <article class="concept"><div class="num">03</div><h3>Interactivity</h3><p>How users participate, make choices, respond, influence, or shape their own media experience.</p><p class="application"><strong>Pokémon example:</strong> Players choose teams, strategies, goals, and which Pokémon to pursue or collect.</p></article>
+        <article class="concept"><div class="num">04</div><h3>Hypermedia</h3><p>How media connects through links, platforms, networks, information systems, social media, and digital culture.</p><p class="application"><strong>Pokémon example:</strong> Players move between games, online Pokédexes, shiny databases, guides, trading networks, and fan communities.</p></article>
+        <article class="concept"><div class="num">05</div><h3>Narrativity</h3><p>How media uses structure, sequence, story, pacing, montage, interaction, or fragments to create meaning.</p><p class="application"><strong>Pokémon example:</strong> Game stories, anime episodes, lore, Pokédex entries, and a player's own collection history build meaning over time.</p></article>
       </div>
     </div></section>
 
@@ -172,8 +184,27 @@
       <div class="hall-note"><strong>Why shiny Pokémon?</strong><br>Shiny hunting gives collecting an extra layer of anticipation. The Pokémon is familiar, but the chance of finding a rare alternate coloration makes each encounter feel special. The time spent searching becomes part of the story I attach to that Pokémon.</div>
     </div></section>
 
+
+    <section class="personal" id="hunt"><div class="wrap">
+      <div class="section-head"><div class="kicker">06 / A personal case study</div><h2>Addicted to the Hunt.</h2>
+        <p class="intro">Shiny hunting is one of the parts of Pokémon I enjoy most. A shiny Pokémon is a rare alternate-color version of a familiar creature, but the appeal is about more than the color change. It is the search, the anticipation, and the satisfaction of finally finding one. The time spent looking becomes part of the Pokémon's story in my collection.</p>
+      </div>
+      <div class="hunt-panel">
+        <p><strong>Why the hunt matters to me</strong></p>
+        <p>I have always enjoyed collecting Pokémon, and shiny hunting adds another goal to that experience. I can recognize a Pokémon I already like, but a shiny version gives me something specific to work toward. It makes an ordinary encounter feel like it could become something memorable. When I finally get one, it is not just another entry in a collection: it represents the effort and excitement that came before it.</p>
+        <div class="hunt-grid">
+          <article class="hunt-concept"><h3>Integration</h3><p>The hunt combines visual design, color, animation, sound, and gameplay. The shiny's appearance is the immediate signal, while the encounter effects and game interface make the discovery feel like an event.</p></article>
+          <article class="hunt-concept"><h3>Immersion</h3><p>Repeating encounters and staying focused on a particular Pokémon can pull me into the game's world. I become invested in the search and start imagining the moment that rare version finally appears.</p></article>
+          <article class="hunt-concept"><h3>Interactivity</h3><p>I am not just watching a story unfold. I choose which Pokémon to pursue, how to search, when to keep going, and which finds deserve a place in my collection. My decisions shape the experience.</p></article>
+          <article class="hunt-concept"><h3>Hypermedia</h3><p>The hunt can extend beyond the game through online guides, shiny databases, community posts, videos, and conversations with other players. These connected resources become part of how people learn about and share shiny hunting.</p></article>
+          <article class="hunt-concept"><h3>Narrativity</h3><p>Every hunt has a beginning, a stretch of uncertainty, and—if I find the Pokémon—a payoff. The finished collection preserves those separate experiences as fragments of a larger personal story. The Pokémon matters, but so does how I got it.</p></article>
+        </div>
+        <div class="hunt-pullquote">The shiny is the result, but the hunt is what gives the result its story.</div>
+      </div>
+    </div></section>
+
     <section class="personal" id="reflection"><div class="wrap">
-      <div class="section-head"><div class="kicker">06 / Personal connection</div><h2>A world I keep coming back to.</h2>
+      <div class="section-head"><div class="kicker">07 / Personal connection</div><h2>A world I keep coming back to.</h2>
         <p class="intro">Pokémon has been part of my life for as long as I can remember. I grew up playing the games and watching the series with my brothers and friends, and it is something I have continued to enjoy into adulthood. Looking at it through media theory gives me a new way to understand why that connection has lasted.</p>
       </div>
       <div class="reflection"><p><strong>Collecting, but in a different kind of world.</strong><br>One of my biggest interests in Pokémon is collecting, especially shiny Pokémon. I have always loved animals and the natural world, and Pokémon gives me a way to discover, collect, and appreciate a huge variety of creatures in a digital environment. I like that this interest can be explored through a game rather than by capturing or disturbing wildlife in the real world. The collection becomes personal: every find has its own story, and the time and effort behind it make it feel meaningful.</p></div>
@@ -184,7 +215,7 @@
     </div></section>
 
     <section class="sources" id="sources"><div class="wrap">
-      <div class="section-head"><div class="kicker">07 / Research and references</div><h2>Sources and further reading.</h2>
+      <div class="section-head"><div class="kicker">08 / Research and references</div><h2>Sources and further reading.</h2>
         <p class="intro">This section will hold the sources used to verify the timeline and support the media analysis. Add any course readings and lecture materials required by the assignment.</p>
       </div>
       <ul>
