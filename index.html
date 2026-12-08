@@ -66,6 +66,20 @@
     .prompt { color:var(--yellow); font-weight:700; }
     .reflection { background:#26334c; padding:24px; border-radius:14px; margin-top:20px; color:#e0e6f0; }
     .reflection p { margin:0; }
+
+    .hall-intro { max-width:720px; color:var(--muted); font-size:1.06rem; }
+    .hall-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:28px; }
+    .hall-card { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+    .hall-art { min-height:170px; display:grid; place-items:center; position:relative; background:radial-gradient(circle at 50% 45%,#fff 0,#f8efd1 42%,#e7e1d1 100%); }
+    .hall-art .star { position:absolute; top:15px; right:17px; color:#d69d20; font-size:1.35rem; }
+    .hall-art .mon { font:700 1.3rem "Space Grotesk",sans-serif; color:#6c7280; letter-spacing:.04em; }
+    .hall-copy { padding:19px 20px 21px; }
+    .hall-copy h3 { margin:0 0 7px; font-size:1.35rem; }
+    .hall-copy p { margin:0; color:var(--muted); }
+    .shiny-label { display:inline-block; margin-bottom:9px; padding:4px 9px; border-radius:99px; background:#fff3cf; color:#896313; font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+    .hall-note { margin-top:24px; padding:22px 24px; border-radius:14px; background:#f0ede4; color:var(--ink); }
+    @media(max-width:760px) { .hall-grid { grid-template-columns:1fr 1fr; } }
+    @media(max-width:480px) { .hall-grid { grid-template-columns:1fr; } }
     .sources { padding-top:45px; }
     .sources li { margin:10px 0; color:var(--muted); overflow-wrap:anywhere; }
     footer { padding:30px 0; background:#111a2b; color:#aeb8ca; font-size:.85rem; }
@@ -77,7 +91,7 @@
   <div class="topbar"><div class="wrap nav">
     <a class="brand" href="#home">POKÉMON<span>.</span> / MEDIA STUDY</a>
     <nav aria-label="Main navigation">
-      <a href="#framework">Course concepts</a><a href="#universe">Media universe</a><a href="#hotcool">Hot & cool</a><a href="#timeline">Timeline</a><a href="#reflection">My connection</a>
+      <a href="#framework">Course concepts</a><a href="#universe">Media universe</a><a href="#hotcool">Hot & cool</a><a href="#timeline">Timeline</a><a href="#halloffame">Hall of Fame</a><a href="#reflection">My connection</a>
     </nav>
   </div></div>
 
@@ -142,8 +156,24 @@
       </div>
     </div></section>
 
+
+    <section id="halloffame"><div class="wrap">
+      <div class="section-head"><div class="kicker">05 / My collection</div><h2>My Pokémon Hall of Fame.</h2>
+        <p class="hall-intro">These six are some of my personal favorites, and every one of them is shiny. I like them for their designs, typings, shiny colors, and the nostalgia attached to them. They are the kind of Pokémon I would want on my own team.</p>
+      </div>
+      <div class="hall-grid">
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">BRELOOM</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Breloom</h3><p>A favorite for its distinctive design and the way its shiny colors make it stand out in my collection.</p></div></article>
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">TOXICROAK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Toxicroak</h3><p>One of the Pokémon whose design and Poison/Fighting typing make it feel like a perfect fit for my team.</p></div></article>
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">HONCHKROW</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Honchkrow</h3><p>I like its bold look and personality. Its shiny form makes an already memorable design even more personal.</p></div></article>
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">GOLURK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Golurk</h3><p>Its unusual, almost ancient-looking design is a big part of why it earned a place among my favorites.</p></div></article>
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">SEISMITOAD</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Seismitoad</h3><p>A favorite that combines a memorable design with a typing and overall feel I really enjoy.</p></div></article>
+        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">CHANDELURE</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Chandelure</h3><p>Its ghostly design and striking shiny coloration make it one of the standouts in my collection.</p></div></article>
+      </div>
+      <div class="hall-note"><strong>Why shiny Pokémon?</strong><br>Shiny hunting gives collecting an extra layer of anticipation. The Pokémon is familiar, but the chance of finding a rare alternate coloration makes each encounter feel special. The time spent searching becomes part of the story I attach to that Pokémon.</div>
+    </div></section>
+
     <section class="personal" id="reflection"><div class="wrap">
-      <div class="section-head"><div class="kicker">05 / Personal connection</div><h2>A world I keep coming back to.</h2>
+      <div class="section-head"><div class="kicker">06 / Personal connection</div><h2>A world I keep coming back to.</h2>
         <p class="intro">Pokémon has been part of my life for as long as I can remember. I grew up playing the games and watching the series with my brothers and friends, and it is something I have continued to enjoy into adulthood. Looking at it through media theory gives me a new way to understand why that connection has lasted.</p>
       </div>
       <div class="reflection"><p><strong>Collecting, but in a different kind of world.</strong><br>One of my biggest interests in Pokémon is collecting, especially shiny Pokémon. I have always loved animals and the natural world, and Pokémon gives me a way to discover, collect, and appreciate a huge variety of creatures in a digital environment. I like that this interest can be explored through a game rather than by capturing or disturbing wildlife in the real world. The collection becomes personal: every find has its own story, and the time and effort behind it make it feel meaningful.</p></div>
@@ -154,7 +184,7 @@
     </div></section>
 
     <section class="sources" id="sources"><div class="wrap">
-      <div class="section-head"><div class="kicker">06 / Research and references</div><h2>Sources and further reading.</h2>
+      <div class="section-head"><div class="kicker">07 / Research and references</div><h2>Sources and further reading.</h2>
         <p class="intro">This section will hold the sources used to verify the timeline and support the media analysis. Add any course readings and lecture materials required by the assignment.</p>
       </div>
       <ul>
