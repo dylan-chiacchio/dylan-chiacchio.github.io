@@ -22,8 +22,11 @@
     nav { display:flex; flex-wrap:wrap; gap:5px; }
     nav a { padding:9px 12px; text-decoration:none; color:var(--muted); font:600 .82rem "Pixelify Sans",sans-serif; border-radius:999px; }
     nav a:hover, nav a:focus { background:#ece9df; color:var(--ink); }
-    .hero { padding:86px 0 72px; background:linear-gradient(90deg,rgba(15,25,43,.68) 0%,rgba(15,25,43,.38) 48%,rgba(15,25,43,.08) 100%),url('https://images7.alphacoders.com/113/thumb-1920-1137042.png') center 48%/cover no-repeat; color:white; overflow:hidden; position:relative; }
-    .hero:after { content:none; }
+    .hero { padding:58px 0; background:linear-gradient(135deg,#111a2b 0%,#1d2b43 100%); color:white; overflow:hidden; position:relative; }
+    .hero-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,.95fr); align-items:center; gap:34px; }
+    .hero-copy { min-width:0; }
+    .hero-art { width:100%; display:flex; align-items:center; justify-content:center; }
+    .hero-art img { display:block; width:100%; height:auto; max-height:520px; object-fit:contain; object-position:center; border-radius:14px; }
     .eyebrow { color:var(--yellow); font:600 .9rem "Pixelify Sans",sans-serif; letter-spacing:.04em; text-transform:uppercase; }
     h1,h2,h3 { font-family:"Pixelify Sans","Space Grotesk",sans-serif; font-weight:700; line-height:1.16; letter-spacing:0; }
     h1 { max-width:780px; margin:18px 0; font-size:clamp(3rem,8vw,6.3rem); }
@@ -96,7 +99,7 @@
     .sources li { margin:10px 0; color:var(--muted); overflow-wrap:anywhere; }
     footer { padding:30px 0; background:#111a2b; color:#aeb8ca; font-size:.85rem; }
     footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
-    @media(max-width:760px) { .nav { align-items:flex-start; flex-direction:column; padding:15px 0; gap:8px; } nav { gap:0; } nav a { padding:8px 9px; font-size:.82rem; } .hero { padding:65px 0 55px; } .concept-grid { grid-template-columns:1fr; } .media-grid,.split { grid-template-columns:1fr; } section { padding:58px 0; } }
+    @media(max-width:760px) { .nav { align-items:flex-start; flex-direction:column; padding:15px 0; gap:8px; } nav { gap:0; } nav a { padding:8px 9px; font-size:.82rem; } .hero { padding:42px 0; } .hero-layout { grid-template-columns:1fr; gap:22px; } .hero-art img { max-height:none; width:min(100%,520px); } .concept-grid { grid-template-columns:1fr; } .media-grid,.split { grid-template-columns:1fr; } section { padding:58px 0; } }
   </style>
 </head>
 <body>
@@ -107,10 +110,13 @@
     </nav>
   </div></div>
 
-  <header class="hero" id="home"><div class="wrap">
-    <div class="eyebrow">An interactive media exhibit · Dylan Chiacchio</div>
-    <h1>Pokémon is <em>more</em> than a game.</h1>
-    <p>How did a video game about catching creatures become a worldwide media universe? This project explores Pokémon through transmedia storytelling, media convergence, audience participation, and the ideas we have studied in electronic media.</p>
+  <header class="hero" id="home"><div class="wrap hero-layout">
+    <div class="hero-copy">
+      <div class="eyebrow">An interactive media exhibit · Dylan Chiacchio</div>
+      <h1>Pokémon is <em>more</em> than a game.</h1>
+      <p>How did a video game about catching creatures become a worldwide media universe? This project explores Pokémon through transmedia storytelling, media convergence, audience participation, and the ideas we have studied in electronic media.</p>
+    </div>
+    <div class="hero-art"><img src="assets/pokemon-hangout.png.png" alt="A colorful Pokémon gathering across a green landscape beside a river at sunset"></div>
   </div></header>
 
   <main>
