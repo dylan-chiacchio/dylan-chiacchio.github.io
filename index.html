@@ -81,7 +81,9 @@
     .hall-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:28px; }
     .hall-card { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
     .hall-art { min-height:170px; display:grid; place-items:center; position:relative; background:radial-gradient(circle at 50% 45%,#fff 0,#f8efd1 42%,#e7e1d1 100%); }
-    .hall-art .star { position:absolute; top:15px; right:17px; color:#d69d20; font-size:1.35rem; }
+    .hall-art .star { position:absolute; top:15px; right:17px; color:#d69d20; font-size:1.35rem; z-index:2; }
+    .hall-art { background-image:url('/assets/hall-of-fame-screens.webp'); background-size:300% 200%; background-repeat:no-repeat; }
+    .hall-art .mon { display:none; }
     .hall-art .mon { font:700 1.3rem "Space Grotesk",sans-serif; color:#6c7280; letter-spacing:.04em; }
     .hall-copy { padding:19px 20px 21px; }
     .hall-copy h3 { margin:0 0 7px; font-size:1.35rem; }
@@ -171,15 +173,15 @@
 
     <section id="halloffame"><div class="wrap">
       <div class="section-head"><div class="kicker">05 / My collection</div><h2>My Pokémon Hall of Fame.</h2>
-        <p class="hall-intro">These six are some of my personal favorites, and every one of them is shiny. I like them for their designs, typings, shiny colors, and the nostalgia attached to them. They are the kind of Pokémon I would want on my own team.</p>
+        <p class="hall-intro">These are my absolute favorite Pokémon. Some very honorable mentions just barely didn't make it. I've always loved their original designs and shiny colorations, their typings, and the nostalgia associated with them is strong since I've always been using them on my teams.</p>
       </div>
       <div class="hall-grid">
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">BRELOOM</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Breloom</h3><p>A favorite for its distinctive design and the way its shiny colors make it stand out in my collection.</p></div></article>
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">TOXICROAK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Toxicroak</h3><p>One of the Pokémon whose design and Poison/Fighting typing make it feel like a perfect fit for my team.</p></div></article>
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">HONCHKROW</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Honchkrow</h3><p>I like its bold look and personality. Its shiny form makes an already memorable design even more personal.</p></div></article>
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">GOLURK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Golurk</h3><p>Its unusual, almost ancient-looking design is a big part of why it earned a place among my favorites.</p></div></article>
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">SEISMITOAD</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Seismitoad</h3><p>A favorite that combines a memorable design with a typing and overall feel I really enjoy.</p></div></article>
-        <article class="hall-card"><div class="hall-art"><span class="star">✦</span><span class="mon">CHANDELURE</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Chandelure</h3><p>Its ghostly design and striking shiny coloration make it one of the standouts in my collection.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:0% 0%"><span class="star">✦</span><span class="mon">BRELOOM</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Breloom</h3><p>A favorite for its distinctive design and the way its shiny colors make it stand out in my collection.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:50% 0%"><span class="star">✦</span><span class="mon">TOXICROAK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Toxicroak</h3><p>One of the Pokémon whose design and Poison/Fighting typing make it feel like a perfect fit for my team.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:100% 0%"><span class="star">✦</span><span class="mon">HONCHKROW</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Honchkrow</h3><p>I like its bold look and personality. Its shiny form makes an already memorable design even more personal.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:0% 100%"><span class="star">✦</span><span class="mon">GOLURK</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Golurk</h3><p>Its unusual, almost ancient-looking design is a big part of why it earned a place among my favorites.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:50% 100%"><span class="star">✦</span><span class="mon">SEISMITOAD</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon Shield</span><h3>Seismitoad</h3><p>A favorite that combines a memorable design with a typing and overall feel I really enjoy.</p></div></article>
+        <article class="hall-card"><div class="hall-art" style="background-position:100% 100%"><span class="star">✦</span><span class="mon">CHANDELURE</span></div><div class="hall-copy"><span class="shiny-label">★ Shiny · Pokémon GO</span><h3>Chandelure</h3><p>Its ghostly design and striking shiny coloration make it one of the standouts in my collection.</p></div></article>
       </div>
       <div class="hall-note"><strong>Why shiny Pokémon?</strong><br>Shiny hunting gives collecting an extra layer of anticipation. The Pokémon is familiar, but the chance of finding a rare alternate coloration makes each encounter feel special. The time spent searching becomes part of the story I attach to that Pokémon.</div>
     </div></section>
