@@ -32,6 +32,9 @@
     h1 { max-width:780px; margin:18px 0; font-size:clamp(3rem,8vw,6.3rem); }
     h1 em { color:var(--yellow); font-style:normal; }
     .hero p { max-width:650px; color:#d5dbea; font-size:1.12rem; }
+    .audio-player { margin-top:24px; max-width:470px; padding:14px 16px; border:1px solid #53627b; border-radius:12px; background:rgba(255,255,255,.07); }
+    .audio-player label { display:block; margin-bottom:8px; color:var(--yellow); font:600 .82rem "Pixelify Sans",sans-serif; }
+    .audio-player audio { display:block; width:100%; height:38px; }
     .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
     .btn { display:inline-block; padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:700; background:var(--yellow); color:var(--ink); }
     .btn.secondary { background:transparent; border:1px solid #647088; color:white; }
@@ -115,6 +118,7 @@
       <div class="eyebrow">An interactive media exhibit · Dylan Chiacchio</div>
       <h1>Pokémon is <em>more</em> than a game.</h1>
       <p>How did a video game about catching creatures become a worldwide media universe? This project explores Pokémon through transmedia storytelling, media convergence, audience participation, and the ideas we have studied in electronic media.</p>
+      <div class="audio-player"><label for="site-music">Pokémon Black &amp; White · relaxing music</label><audio id="site-music" controls preload="none" loop><source src="assets/pokemon-background-music.mp3" type="audio/mpeg">Your browser does not support the audio player.</audio></div>
     </div>
     <div class="hero-art"><img src="assets/pokemon-hangout.png.png" alt="A colorful Pokémon gathering across a green landscape beside a river at sunset"></div>
   </div></header>
